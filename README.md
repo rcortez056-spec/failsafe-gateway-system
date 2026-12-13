@@ -3,7 +3,8 @@
 A simulated routing gate for agent workflows. It validates an incoming payload, passes clean payloads forward, and flags failed payloads for human review.
 
 ## Live Demo
-https://ramon-fail-safe.netlify.app: browser demo with scripted scenarios. It makes no live API calls.
+
+https://ramon-fail-safe-v2.netlify.app: browser demo with scripted scenarios. It makes no live API calls.
 
 ## What the Demo Does
 - Validates form input before routing. The checks (email contains `@`, company and job title not empty) really run in the browser. **Clean payload** uses what you type, or sample values if the fields are empty. The other buttons send fixed payloads.
